@@ -16,32 +16,19 @@ export const categoryColors: Record<TravelCategory, string> = {
 };
 
 export const categoryLabels: Record<TravelCategory, string> = {
-  home: "Home / School",
+  home: "School",
   hackathon: "Hackathon",
   travel: "Travel",
 };
 
 export const travelPlaces: TravelPlace[] = [
-  // Home & School
-  {
-    name: "Clarksburg, WV",
-    lat: 39.2806451,
-    lng: -80.3445341,
-    category: "home",
-    description: "My hometown",
-  },
+  // School
   {
     name: "West Virginia University",
     lat: 39.6480359,
     lng: -79.9697147,
     category: "home",
     description: "Where I study Electrical & Computer Engineering",
-  },
-  {
-    name: "Bridgeport, WV",
-    lat: 39.2864787,
-    lng: -80.2561981,
-    category: "home",
   },
 
   // Hackathons

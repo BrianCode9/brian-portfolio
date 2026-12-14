@@ -1,20 +1,11 @@
 import React from "react";
 import { ChevronDown } from "lucide-react";
-import ClockField from "@/components/ui/clock-field";
 import AnimatedButton from "@/components/ui/animatedbutton";
 
 const HeroSection = () => {
   return (
-    <div className="relative flex min-h-svh w-full items-center justify-center overflow-hidden bg-white px-6">
-      <ClockField />
-
-      {/* White spotlight that fades the clock lines out behind the name */}
-      <div
-        className="pointer-events-none absolute inset-0 bg-radial from-white from-35% to-transparent to-70%"
-        aria-hidden="true"
-      />
-
-      <div className="relative z-10 flex flex-col items-center gap-5 text-center">
+    <div className="relative flex min-h-svh w-full items-center justify-center bg-white px-6">
+      <div className="flex flex-col items-center gap-5 text-center">
         <p className="text-sm tracking-[0.3em] text-gray-600 uppercase md:text-base">
           Hello, I&apos;m
         </p>
@@ -31,7 +22,7 @@ const HeroSection = () => {
 
         <div className="flex flex-col gap-1">
           <p className="text-lg font-semibold tracking-wide text-black md:text-2xl">
-            ECE @ WVU
+            EE &amp; CPE Student at WVU
           </p>
           <p className="text-base text-gray-600 md:text-lg">
             Interested in FPGAs and ASIC design
@@ -51,7 +42,7 @@ const HeroSection = () => {
       <a
         href="#about"
         aria-label="Scroll to About section"
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-black motion-reduce:animate-none"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-black"
       >
         <ChevronDown size={36} />
       </a>

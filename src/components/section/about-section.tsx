@@ -2,7 +2,6 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import AnimatedButton from "../ui/animatedbutton";
-import { currently } from "@/data/currently";
 
 const AboutSection = () => {
   return (
@@ -20,24 +19,12 @@ const AboutSection = () => {
               <p>
                 I&apos;m an electrical and computer engineering dual degree
                 student at West Virginia University. Right now I TA the digital
-                logic lab, and this past summer I was a Software Engineer Intern
-                at WVU&apos;s Cyber-Resilience Resource Center, building a
+                logic lab and work as a Cyber/Software Engineer Intern at
+                WVU&apos;s Cyber-Resilience Resource Center, building a
                 cybersecurity compliance platform. In my free time, I enjoy
                 starting projects, cooking, and traveling.
               </p>
             </div>
-            {currently.length > 0 && (
-              <div className="border-orange-highlight border-l-4 pl-4">
-                <p className="text-orange-highlight mb-1 text-sm font-semibold tracking-[0.2em] uppercase">
-                  Currently
-                </p>
-                <ul className="space-y-1 text-base text-white md:text-lg">
-                  {currently.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
             <div>
               <Link href={"/about"}>
                 <AnimatedButton variant="teal">More</AnimatedButton>

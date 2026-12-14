@@ -22,6 +22,26 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "DefenseBits",
+    slug: "defensebits",
+    categories: ["Digital Design", "Software"],
+    tags: [
+      "VHDL",
+      "GHDL",
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "Python",
+      "Docker",
+      "PostgreSQL",
+    ],
+    description: "Auto-graded VHDL practice site for learning digital design",
+    featured: true,
+    wip: false,
+    date: "2026-12",
+    image: "/images/projects/defensebits-problem.png",
+  },
+  {
     title: "Budget Flow",
     slug: "budget-flow",
     categories: ["Software"],
@@ -36,7 +56,7 @@ export const projects: Project[] = [
       "Sankey API",
     ],
     description: "Budget tracking web app built at TartanHacks (CMU)",
-    featured: true,
+    featured: false,
     wip: false,
     date: "2026-02",
     image: "/images/projects/budget-flow-strategy.png",
