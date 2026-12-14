@@ -16,20 +16,15 @@ export default function ExperiencePage() {
         <ol className="flex flex-col">
           {experience.map((entry, i) => {
             const isLast = i === experience.length - 1;
-            const isCurrent = entry.dateRange.includes("Present");
 
             return (
               <li
                 key={`${entry.company}-${entry.title}`}
-                className="group relative flex gap-4 sm:gap-6"
+                className="relative flex gap-4 sm:gap-6"
               >
                 {/* Timeline rail: the logo is the node, the line runs to the next one */}
                 <div className="relative flex shrink-0 flex-col items-center">
-                  <div
-                    className={`relative z-10 h-12 w-12 overflow-hidden rounded-full border-2 bg-white p-1.5 transition-colors duration-200 sm:h-14 sm:w-14 ${
-                      isCurrent ? "border-orange-highlight" : "border-suit-teal"
-                    }`}
-                  >
+                  <div className="relative z-10 h-12 w-12 overflow-hidden rounded-full bg-white sm:h-14 sm:w-14">
                     {entry.logo && (
                       <Image
                         src={entry.logo}
@@ -44,7 +39,7 @@ export default function ExperiencePage() {
                 </div>
 
                 <div className={`flex-1 ${isLast ? "" : "pb-10"}`}>
-                  <div className="flex flex-col gap-1 rounded-md px-4 py-3 transition-colors duration-200 group-hover:bg-gray-100 sm:flex-row sm:items-baseline sm:justify-between">
+                  <div className="flex flex-col gap-1 rounded-md px-4 py-3 sm:flex-row sm:items-baseline sm:justify-between">
                     <div>
                       <h2 className="text-xl font-bold text-black">
                         {entry.title}

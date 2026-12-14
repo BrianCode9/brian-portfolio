@@ -3,7 +3,8 @@ import { ImageResponse } from "next/og";
 // Link preview card for LinkedIn, Discord, iMessage, and so on. Next renders
 // it to a PNG at build time and wires up the og:image tags automatically.
 
-export const alt = "Brian Ngo - ECE @ WVU, interested in FPGAs and ASIC design";
+export const alt =
+  "Brian Ngo - EE & CPE Student at WVU, interested in FPGAs and ASIC design";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -61,7 +62,7 @@ export default function OpengraphImage() {
       </div>
       <div style={{ width: 160, height: 8, background: ORANGE }} />
       <div style={{ fontSize: 40, color: "black", marginTop: 32 }}>
-        ECE @ WVU
+        EE &amp; CPE Student at WVU
       </div>
       <div style={{ fontSize: 32, color: "#4b5563", marginTop: 4 }}>
         Interested in FPGAs and ASIC design
